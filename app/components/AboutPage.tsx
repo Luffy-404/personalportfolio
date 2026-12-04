@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FaBookOpen, FaFilm, FaGamepad, FaSpotify } from "react-icons/fa";
 import { aboutImageAssets, journeyCards } from "../data/about";
 import { getAboutImageUrl } from "../lib/about-images";
+import { ScrollReveal } from "./ScrollReveal";
 
 const cardIcons = {
   spotify: FaSpotify,
@@ -36,7 +37,7 @@ export async function AboutPage() {
         <p>About Prince</p>
       </header>
 
-      <section className="journey" aria-labelledby="journey-title">
+      <ScrollReveal variant="group" amount={.05}><section className="journey" aria-labelledby="journey-title">
         <h1 id="journey-title">My Journey</h1>
         <div className="journey-grid">
           <article className="journey-intro">
@@ -64,7 +65,7 @@ export async function AboutPage() {
             );
           })}
         </div>
-      </section>
+      </section></ScrollReveal>
     </main>
   );
 }

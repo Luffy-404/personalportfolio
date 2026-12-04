@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { aboutImageAssets, type AboutImageAssetKey } from "../data/about";
 
-const aboutImagesDirectory = path.join(process.cwd(), "PORTFOLIO_PROD", "assets", "images");
+const aboutImagesDirectory = path.join(process.cwd(), "public", "images", "about");
 
 export function getAboutImagePath(asset: AboutImageAssetKey) {
   return path.join(aboutImagesDirectory, aboutImageAssets[asset].fileName);
